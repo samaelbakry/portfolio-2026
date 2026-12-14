@@ -10,9 +10,9 @@ import { staggerContainer, viewportOnce } from "@/lib/motion";
 export function Projects() {
   return (
     <section id="projects" className="relative overflow-hidden py-24 sm:py-32">
-        <div
+      <div
         aria-hidden
-        className="pointer-events-none absolute -left-40 top-32 -z-10 h-80 w-80 rounded-full bg-accent/5 blur-3xl"
+        className="pointer-events-none absolute -left-40 top-32 -z-10 h-96 w-96 rounded-full bg-accent/10 blur-3xl"
       />
       <Container>
         <SectionHeading
@@ -21,13 +21,12 @@ export function Projects() {
           description="Three builds that cover mobile, e-commerce, and social — each with real authentication, state management, and reusable components."
         />
 
-
         <motion.div
-          variants={staggerContainer(0.1)}
+          variants={staggerContainer(0.12)}
           initial="hidden"
           whileInView="show"
           viewport={viewportOnce}
-          className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+          className="mt-14 grid gap-8 sm:grid-cols-1 lg:grid-cols-2"
         >
           {projects.map((project) => (
             <ProjectCard key={project.slug} project={project} />

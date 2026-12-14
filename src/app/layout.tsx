@@ -1,8 +1,7 @@
-import type { Metadata } from "next";
-import Script from "next/script";
-import { Inter, Manrope } from "next/font/google";
-import { ThemeProvider, themeInitScript } from "@/components/ui/ThemeProvider";
+import { ThemeProvider } from "@/components/ui/ThemeProvider";
 import { personal } from "@/data/cv";
+import type { Metadata } from "next";
+import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
